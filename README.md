@@ -1,5 +1,5 @@
 # NoSQL Injection Bruteforce Tool 
-![Tool Screenshot](screenshot.png)
+![Tool Screenshot](Screenshot.png)
 
 An advanced Bash-based tool designed to exploit NoSQL injection vulnerabilities, specifically targeting MongoDB `$regex` operators. It performs character-by-character extraction of passwords or flags with high reliability and customizable options.
 
