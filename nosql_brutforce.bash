@@ -2,7 +2,7 @@
 
 # ╔══════════════════════════════════════════════════════════════╗
 # ║          Advanced NoSQL Injection Bruteforce Tool           ║
-# ║                    Version 2.0 Pro                          ║
+# ║                                                             ║
 # ╚══════════════════════════════════════════════════════════════╝
 
 set -euo pipefail
@@ -78,8 +78,8 @@ show_banner() {
 ║      [ Information Sniffing Dog ]                            ║
 ║                                                              ║
 ║          Advanced NoSQL Injection Tool                       ║
-║                     Version: x001                            ║
-║                     Tag: nosql                               ║
+║                     made by: x001                            ║
+║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 EOF
     echo -e "${NC}"
