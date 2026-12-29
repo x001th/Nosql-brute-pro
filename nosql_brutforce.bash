@@ -2,7 +2,7 @@
 
 # ╔══════════════════════════════════════════════════════════════╗
 # ║          Advanced NoSQL Injection Bruteforce Tool           ║
-# ║                    Version x002 (nosql)                     ║
+# ║                    owner   x001 (nosql)                     ║
 # ╚══════════════════════════════════════════════════════════════╝
 
 # FIXED: Removed 'u' flag to prevent unbound variable crashes with --help and empty arrays
@@ -95,8 +95,8 @@ show_banner() {
 ║      [ Information Sniffing Dog ]                            ║
 ║                                                              ║
 ║          Advanced NoSQL Injection Tool                       ║
-║                     Version: x002                            ║
-║                     Tag: nosql                               ║
+║                      x001                                    ║
+║                   Tag: nosql                                 ║
 ╚══════════════════════════════════════════════════════════════╝
 EOF
     echo -e "${NC}"
