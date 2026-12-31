@@ -23,4 +23,4 @@ No complex dependencies required. Just clone the repository and make the script 
 ```bash
 git clone https://github.com/YOUR_USERNAME/nosql-brute-pro.git
 cd nosql-brute-pro
-chmod +x nosql_brutforce.sh
+chmod +x nosql_brutforce.bash
